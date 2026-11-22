@@ -2404,6 +2404,22 @@ html[data-motion="off"] *::after {
   }
 }
 
+/* The narrowest phones (320px): a smaller sheet so it fits inside the side gutters. */
+@media (max-width: 360px) {
+  .make-sheet {
+    gap: 10px;
+    padding: 14px;
+  }
+  .make-sheet img {
+    width: 160px;
+    background-size: 20px 20px;
+  }
+  .make-rows {
+    grid-auto-rows: 20px;
+    font-size: 10px;
+  }
+}
+
 /* On a phone, the pill keeps the promise and drops the roadmap (it's under Features too). */
 @media (max-width: 440px) {
   .compat-soon {
