@@ -48,7 +48,7 @@ const COMPARE_ROWS: [string, string, string, string][] = [
   ["Talks back", "Yes, out loud, or as text in 💬 mode", "Yes, in its conversation modes", "No. It writes your words for you"],
   ["Coding agents", "Claude Code and Codex", "Codex", "Doesn’t run agents; types into their prompt box"],
   ["Hands off work", "To any session you name, Claude Code or Codex, or to a coordinator that starts its own workers", "Only to subagents its own session starts", "No"],
-  ["Sessions you start yourself", "Sees and steers them all at once, in any terminal, with pix", "No. Each session manages only itself and its subagents", "Not its job"],
+  ["Sessions you start yourself", "Sees and steers them all at once, in any terminal, with pix, and resumes past ones from History", "No. Each session manages only itself and its subagents", "Not its job"],
   ["When a session is done", "Says so in one sentence and takes you to its tab", "Agents report back in the conversation", "Not its job"],
   ["Runs on", "macOS 14+ on Apple silicon", "Codex CLI and the ChatGPT desktop app", "Mac, Windows, iPhone and Android"],
   ["Price", "Free and open source; your own OpenAI or Gemini key for voice", "Comes with your ChatGPT or Codex plan", "Free tier; Pro from $12 a month, billed yearly"],
@@ -339,7 +339,7 @@ export default function Home() {
           <Feature
             n={1}
             title="Talk to it, or type"
-            body="Press ⌃⌥Space or double-click Pixie and just talk, hands off the keyboard. Answers come back short and spoken, and Pixie does quick things itself: the time, the weather, a timer, a sum, some music. Your words and Pixie’s show as captions while you talk, and ‹ › steps back through the last few minutes of replies. In a meeting? Flip the toggle under Pixie to 💬 and type instead: the answer shows as text, without a sound."
+            body="Press ⌃⌥Space or double-click Pixie and just talk, hands off the keyboard. Answers come back short and spoken, and Pixie does quick things itself: the time, the weather, a timer, a sum, some music. Your words and Pixie’s show as captions while you talk, and ‹ › steps back through the last few minutes of replies. In a meeting? Flip the toggle under Pixie to 💬 and type instead: the answer shows as text, without a sound. In Settings, pick the voice model from the ones your OpenAI or Gemini account lists."
           >
             <div className="feat-panel talk">
               <div className="keys" aria-label="Control, Option, Space">
@@ -429,7 +429,7 @@ export default function Home() {
             n={4}
             reverse
             title="Tells you when it’s done"
-            body="No more checking back on a session, or flipping through tabs to find the one you meant. When a long turn in one of your sessions ends, Pixie says what happened in one sentence. Each session names itself after its project and task, so you can say “tell the login-bug one to stop.” A button under Pixie’s words takes you straight to that session’s terminal tab."
+            body="No more checking back on a session, or flipping through tabs to find the one you meant. When a long turn in one of your sessions ends, Pixie says what happened in one sentence. Each session names itself after its project and task, so you can say “tell the login-bug one to stop.” A button under Pixie’s words takes you straight to that session’s terminal tab. Pixie can say an update without turning your mic on, and you choose when it listens for an answer: always, only when the update asks you something, or never."
           >
             <DoneDemo />
           </Feature>
@@ -437,7 +437,7 @@ export default function Home() {
           <Feature
             n={5}
             title="Reaches the sessions you already run"
-            body="Start Claude Code or Codex with pix in any terminal: WebStorm, iTerm, VS Code. The agent looks and works exactly as usual. The difference is that Pixie can now see that session, message it, interrupt it and pass on its questions, right next to its own workers. Say “show me the api session” and its tab comes to the front. Install pix from Settings ▸ Coordinator ▸ pix command."
+            body="Start Claude Code or Codex with pix in any terminal: WebStorm, iTerm, VS Code. The agent looks and works exactly as usual. The difference is that Pixie can now see that session, message it, interrupt it and pass on its questions, right next to its own workers. Say “show me the api session” and its tab comes to the front. DeskPixie also remembers your last 20 pix sessions: choose one under History in the menu bar to resume it where you left off. Install pix from Settings ▸ Coordinator ▸ pix command."
           >
             <div className="feat-panel term">
               <div className="term-win">
@@ -585,7 +585,8 @@ export default function Home() {
           <h2>Pick your pixie</h2>
           <p>
             Four hand-drawn characters, each with its own moods for listening, thinking, handing off
-            work and celebrating.
+            work and celebrating. The one you pick becomes your menu bar and Dock icon too. Make Pixie any
+            size, from Tiny for small screens to Huge.
           </p>
           <PixiePicker />
         </div>
@@ -617,7 +618,7 @@ export default function Home() {
               </li>
               <li>
                 <b>Drop it in your pixies folder</b>
-                <span>Pixie ▸ Reload Pixies, then pick it in Settings. Zip the folder to share it.</span>
+                <span>Pixie ▸ Reload Pixies, then pick it in Settings. It becomes your menu bar icon too. Zip the folder to share it.</span>
               </li>
             </ol>
             <a href={PIXIE_GUIDE_URL} className="make-link">
