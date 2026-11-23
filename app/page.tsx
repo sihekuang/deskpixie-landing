@@ -585,8 +585,8 @@ export default function Home() {
           <h2>Pick your pixie</h2>
           <p>
             Four hand-drawn characters, each with its own moods for listening, thinking, handing off
-            work and celebrating. The one you pick becomes your menu bar and Dock icon too. Make Pixie any
-            size, from Tiny for small screens to Huge.
+            work and celebrating. The one you pick becomes your menu bar and Dock icon too. Pick its size from the menu
+            bar, from Tiny for small screens to Huge.
           </p>
           <PixiePicker />
         </div>
