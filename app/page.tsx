@@ -429,7 +429,7 @@ export default function Home() {
             n={4}
             reverse
             title="Tells you when it’s done"
-            body="No more checking back on a session, or flipping through tabs to find the one you meant. When a long turn in one of your sessions ends, Pixie says what happened in one sentence. Each session names itself after its project and task, so you can say “tell the login-bug one to stop.” A button under Pixie’s words takes you straight to that session’s terminal tab. Pixie can say an update without turning your mic on, and you choose when it listens for an answer: always, only when the update asks you something, or never. Press ⌃⌥Space while it talks to answer right away. A question you miss is asked once more the next time Pixie listens, and one you’ve already answered in the terminal or chat isn’t read out."
+            body="No more checking back on a session, or flipping through tabs to find the one you meant. When a long turn in one of your sessions ends, Pixie says what happened in one sentence. Each session names itself after its project and task, so you can say “tell the login-bug one to stop.” A button under Pixie’s words takes you straight to that session’s terminal tab. Pixie can say an update without turning your mic on, and you choose when it listens for an answer: always, only when the update asks you something, or never. Press ⌃⌥Space while it talks to answer right away. A question you miss is asked once more the next time Pixie listens, and one you’ve already answered in the terminal or the chat window isn’t read out."
           >
             <DoneDemo />
           </Feature>
@@ -437,7 +437,7 @@ export default function Home() {
           <Feature
             n={5}
             title="Reaches the sessions you already run"
-            body="Start Claude Code or Codex with pix in any terminal: WebStorm, iTerm, VS Code. The agent looks and works exactly as usual. The difference is that Pixie can now see that session, message it, interrupt it and pass on its questions, right next to its own workers. Say “show me the api session” and its tab comes to the front. DeskPixie also remembers your last 20 pix sessions: choose one under History in the menu bar to resume it where you left off. Install pix from Settings ▸ Coordinator ▸ pix command."
+            body="Start Claude Code or Codex with pix in any terminal: WebStorm, iTerm, VS Code. The agent looks and works exactly as usual. The difference is that Pixie can now see that session, message it, interrupt it and pass on its questions, right next to its own workers. Say “show me the api session” and its tab comes to the front. DeskPixie also remembers your last 20 pix sessions: pick one under History in the menu bar and its conversation opens again in a new terminal tab, in the same project. Install pix from Settings ▸ Coordinator ▸ pix command."
           >
             <div className="feat-panel term">
               <div className="term-win">
@@ -585,7 +585,7 @@ export default function Home() {
           <h2>Pick your pixie</h2>
           <p>
             Four hand-drawn characters, each with its own moods for listening, thinking, handing off
-            work and celebrating. The one you pick becomes your menu bar and Dock icon too. Pick its size from the menu
+            work and celebrating. The one you pick becomes your menu bar icon too, and the Dock icon while Settings or the chat window is open. Pick its size from the menu
             bar, from Tiny for small screens to Huge.
           </p>
           <PixiePicker />
