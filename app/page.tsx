@@ -429,7 +429,7 @@ export default function Home() {
             n={4}
             reverse
             title="Tells you when it’s done"
-            body="No more checking back on a session, or flipping through tabs to find the one you meant. When a long turn in one of your sessions ends, Pixie says what happened in one sentence. Each session names itself after its project and task, so you can say “tell the login-bug one to stop.” A button under Pixie’s words takes you straight to that session’s terminal tab. Pixie can say an update without turning your mic on, and you choose when it listens for an answer: always, only when the update asks you something, or never."
+            body="No more checking back on a session, or flipping through tabs to find the one you meant. When a long turn in one of your sessions ends, Pixie says what happened in one sentence. Each session names itself after its project and task, so you can say “tell the login-bug one to stop.” A button under Pixie’s words takes you straight to that session’s terminal tab. Pixie can say an update without turning your mic on, and you choose when it listens for an answer: always, only when the update asks you something, or never. Press ⌃⌥Space while it talks to answer right away. A question you miss is asked once more the next time Pixie listens, and one you’ve already answered in the terminal or chat isn’t read out."
           >
             <DoneDemo />
           </Feature>
