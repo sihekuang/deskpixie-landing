@@ -2597,3 +2597,24 @@ html[data-motion="off"] *::after {
     width: 104px;
   }
 }
+
+/* 4: terminal (feature 05): the panel sits in the flow, so the card keeps its shape but grows taller instead of
+   squeezing the terminal behind the roster on mid-width screens. */
+.feat-card:has(.term) {
+  display: grid;
+}
+.feat-panel.term {
+  position: relative;
+  inset: auto;
+}
+.feat-panel.term .term-win {
+  flex-shrink: 0;
+}
+
+/* 4: terminal (feature 05): the History entry under the session rows. */
+.roster-hist {
+  margin-top: 2px;
+  border-top: 1px solid #f0efea;
+  border-radius: 0 0 8px 8px;
+  color: #6b6b66;
+}
